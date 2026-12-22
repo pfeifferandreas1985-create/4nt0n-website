@@ -4,6 +4,6 @@
                   Leer = Formular zeigt einen Hinweis statt abzuschicken. Der Dienst muss Double-Opt-in können
                   (Pflicht in Deutschland) und in der Datenschutzerklärung genannt werden. */
 window.GTR_KONFIG = {
-  kontaktEmail: "",
+  kontaktEmail: "pfeiffer.andreas1985@gmail.com",
   anmeldungUrl: ""
 };
