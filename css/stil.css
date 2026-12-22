@@ -330,3 +330,160 @@ p { margin: 0 0 1rem; }
 .steckbrief { background: #fff; border: 3px solid var(--tinte); box-shadow: 6px 6px 0 var(--tinte); padding: .9rem 1.1rem 1rem; display: flex; flex-direction: column; gap: .15rem; }
 .steckbrief b { font-family: var(--display); font-style: italic; font-weight: 900; text-transform: uppercase; font-size: 1.35rem; line-height: 1.1; }
 .steckbrief > span:last-child { color: var(--tinte-gedimmt); font-size: .95rem; }
+
+/* ---------- Maker-Seite ---------- */
+.griech { font-family: var(--marke); letter-spacing: .14em; color: var(--eis); font-size: .9rem; }
+.systembild { margin-top: 2.2rem; background: #eef1f4; border: 3px solid var(--tinte); box-shadow: 10px 10px 0 var(--eis); }
+.systembild img { width: 100%; height: auto; }
+.systembild figcaption { display: flex; justify-content: space-between; gap: 1rem; padding: .6rem 1rem; background: var(--tinte); color: var(--gedimmt); font-family: var(--mono); font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; }
+.systembild figcaption b { color: var(--gelb); font-weight: 400; }
+.faehigkeiten { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 2rem; }
+.faehigkeit { background: #fff; border: 3px solid var(--tinte); box-shadow: 5px 5px 0 var(--tinte); padding: .9rem 1rem 1rem; display: flex; flex-direction: column; gap: .2rem; }
+.faehigkeit b { font-family: var(--display); font-style: italic; font-weight: 900; text-transform: uppercase; font-size: 1.12rem; line-height: 1.15; }
+.faehigkeit p { margin: .2rem 0 0; color: var(--tinte-gedimmt); font-size: .9rem; line-height: 1.45; }
+@media (max-width: 980px) { .faehigkeiten { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .faehigkeiten { grid-template-columns: 1fr; } }
+.produkte { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 2rem; }
+.produkt { display: flex; flex-direction: column; border: 2px solid var(--linie); background: var(--flaeche); scroll-margin-top: 90px; }
+.produkt img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #000; border-bottom: 2px solid var(--linie); }
+.produkt-text { padding: 1rem 1.1rem 1.2rem; display: flex; flex-direction: column; gap: .25rem; flex: 1; }
+.produkt h3 { margin: .1rem 0 0; font-size: 1.3rem; }
+.produkt ul { margin: .6rem 0 0; padding: 0; list-style: none; }
+.produkt li { font-size: .9rem; color: var(--gedimmt); padding: .35rem 0 .35rem 1.1rem; border-top: 1px solid var(--linie); position: relative; }
+.produkt li::before { content: "■"; position: absolute; left: 0; top: .42rem; font-size: .6rem; color: var(--orange); }
+.produkt .preiszeile { margin-top: auto; padding-top: 1rem; }
+@media (max-width: 900px) { .produkte { grid-template-columns: 1fr; max-width: 520px; } }
+.preiszeile { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.2rem; }
+.preis { font-family: var(--display); font-style: italic; font-weight: 900; text-transform: uppercase; font-size: .95rem; padding: .4em .8em; border: 3px dashed currentColor; transform: rotate(-3deg); color: var(--text); }
+.knopf.klein { font-size: .85rem; padding: .55em 1em; box-shadow: 3px 3px 0 var(--orange); }
+.interesse-liste { list-style: none; margin: 0; padding: 0; border: 3px solid var(--tinte); background: #fff; }
+.interesse-liste li { padding: .7rem 1rem; border-top: 1px dashed #c9c3b4; font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: .95rem; }
+.interesse-liste li:first-child { border-top: 0; }
+.interesse-liste li::before { content: "☐ "; color: var(--orange); font-style: normal; }
+.ce-kacheln { min-width: 0; }
+.ce-kacheln .zahl { font-size: clamp(1.5rem, 3vw, 2.2rem); }
+@media (max-width: 600px) { .ce-kacheln { grid-template-columns: 1fr; } }
+/* Navigation mit Maker-Punkt: kein Umbruch, enger zwischen 981 und 1180 px */
+.nav a, .sprache { white-space: nowrap; }
+@media (min-width: 981px) and (max-width: 1180px) { .kopf .innen { gap: .8rem; } .nav { gap: .85rem; } .nav a { font-size: .82rem; } .kopf .gtr { font-size: 1rem; } }
+/* Zubehör auf Papier */
+.zubehoer .produkt { background: #fff; border: 3px solid var(--tinte); box-shadow: 6px 6px 0 var(--tinte); }
+.zubehoer .produkt img { aspect-ratio: 3 / 2; background: #e9ebee; border-bottom: 3px solid var(--tinte); }
+.zubehoer .produkt li { color: var(--tinte-gedimmt); border-top-color: #e3ddd0; }
+.zubehoer .preis { color: var(--tinte); }
+.zubehoer .hinweis { color: var(--tinte-gedimmt); }
+@media (max-width: 900px) { .zubehoer.produkte { grid-template-columns: 1fr 1fr; max-width: none; } }
+@media (max-width: 600px) { .zubehoer.produkte { grid-template-columns: 1fr; } }
+/* Geplante Preise */
+.preis small { display: block; font-family: var(--mono); font-style: normal; font-weight: 400; font-size: .6rem; letter-spacing: .14em; opacity: .75; }
+.preis { text-align: center; line-height: 1.1; }
+.eigenschaften { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 600px) { .eigenschaften { grid-template-columns: 1fr 1fr; } }
+.preis-eigenschaft { background: var(--gelb); }
+/* Preis + Knopf immer in einer Zeile, Preisfeld gleich breit */
+.produkt .preiszeile { flex-wrap: nowrap; gap: .9rem; }
+.preis { white-space: nowrap; min-width: 6.4em; padding: .4em .6em; flex: none; }
+.knopf.klein { white-space: nowrap; flex: none; }
+/* Bausatz: Bilder in Teilekarten, Verweis auf Einzelteile */
+.teilekarte img { aspect-ratio: 4 / 3; background: #e9ebee; }
+.teilekarte .einzeln { align-self: flex-start; margin-top: .45rem; font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: .78rem; text-decoration: none; color: var(--tinte); background: var(--gelb); border: 2px solid var(--tinte); padding: .15em .55em; }
+.teilekarte .einzeln:hover { color: var(--tinte); background: #ffe066; }
+.einzeln-hinweis { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem 2rem; flex-wrap: wrap; margin-top: 2rem; padding: 1.1rem 1.3rem; border: 3px dashed var(--tinte); background: #fff; }
+.einzeln-hinweis b { font-family: var(--display); font-style: italic; font-weight: 900; text-transform: uppercase; font-size: 1.15rem; }
+.einzeln-hinweis p { margin: .25rem 0 0; color: var(--tinte-gedimmt); font-size: .95rem; max-width: 62ch; }
+.platinenbild { background: #000; color: var(--text); box-shadow: 8px 8px 0 var(--orange); }
+.platinenbild img { max-height: none; }
+.platinenbild figcaption { border-top-color: var(--linie); }
+.platinenbild figcaption b { font-family: var(--marke); font-style: normal; font-weight: 400; letter-spacing: .12em; color: var(--eis); }
+.platinenbild p { color: var(--gedimmt); font-size: .92rem; margin: .7rem 0 .6rem; }
+.platinenbild .einzeln { display: inline-block; font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: .78rem; text-decoration: none; color: var(--tinte); background: var(--gelb); border: 2px solid var(--tinte); padding: .15em .55em; }
+/* Platinen auf hellem Studio-Grund (Andi 21.12.: schwarz auf schwarz wirkt nicht) */
+.produkt img { background: #eef1f4; }
+.platinenbild { background: #fff; color: var(--tinte); box-shadow: 8px 8px 0 var(--eis); }
+.platinenbild figcaption { border-top-color: var(--tinte); }
+.platinenbild figcaption b { color: #1f7fb6; }
+.platinenbild p { color: var(--tinte-gedimmt); }
+/* Bausatz: erst der Roboter, Teile klein in einer Liste (Andi 21.12.) */
+.bausatz-held { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 64px); align-items: center; margin-top: 2rem; }
+.bausatz-held .eigenschaften { grid-template-columns: 1fr 1fr; margin: 0; }
+@media (max-width: 900px) { .bausatz-held { grid-template-columns: 1fr; } }
+.im-karton { margin-top: 2.4rem; border: 3px solid var(--tinte); background: #fff; }
+.im-karton summary { cursor: pointer; list-style: none; padding: .9rem 3rem .9rem 1.1rem; position: relative; display: flex; flex-wrap: wrap; gap: .3rem 1rem; align-items: baseline; font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: 1.05rem; }
+.im-karton summary::-webkit-details-marker { display: none; }
+.im-karton summary::after { content: "+"; position: absolute; right: 1.1rem; top: 50%; transform: translateY(-50%); font-size: 1.6rem; color: var(--orange); }
+.im-karton[open] summary::after { content: "–"; }
+.im-karton summary small { font-family: var(--mono); font-style: normal; font-weight: 400; font-size: .68rem; letter-spacing: .12em; color: var(--tinte-gedimmt); }
+.im-karton .hinweis { padding: 0 1.1rem 1rem; margin: 0; }
+.teileliste { list-style: none; margin: 0; padding: 0 1.1rem .6rem; columns: 2; column-gap: 2rem; border-top: 2px dashed #d8d2c4; }
+.teileliste li { break-inside: avoid; display: flex; align-items: center; gap: .7rem; padding: .45rem 0; border-bottom: 1px dashed #e3ddd0; font-size: .9rem; }
+.teileliste img { width: 48px; height: 36px; object-fit: contain; background: #eef1f4; flex: none; }
+.teileliste b { display: block; font-weight: 600; }
+.teileliste small { display: block; color: var(--tinte-gedimmt); font-size: .8rem; line-height: 1.3; }
+.teileliste .menge { margin-left: auto; font-family: var(--mono); font-size: .8rem; white-space: nowrap; }
+.teileliste a { font-family: var(--mono); font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+@media (max-width: 760px) { .teileliste { columns: 1; } }
+/* Lernen: Sim-Clips mit Laborkamera-Overlay */
+.laborclips { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: clamp(36px, 5vw, 56px); }
+.laborclips-fuss { grid-column: 1 / -1; margin: .2rem 0 0; }
+@media (max-width: 760px) { .laborclips { grid-template-columns: 1fr; } }
+.laborbild { position: relative; background: #000; border: 1px solid var(--linie); overflow: hidden; }
+.laborbild video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.hud { position: absolute; inset: 0; pointer-events: none; font-family: var(--mono); font-size: clamp(.55rem, 1.1vw, .72rem); letter-spacing: .14em; text-transform: uppercase; color: var(--eis); text-shadow: 0 0 6px rgba(0,0,0,.8); }
+.hud::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0 1px, transparent 1px 3px), radial-gradient(120% 90% at 50% 50%, transparent 60%, rgba(0,0,0,.45) 100%); }
+.hud > span { position: absolute; }
+.hud-ol { left: 6%; top: 7%; color: #fff; }
+.hud-or { right: 6%; top: 7%; color: #ff5a5a; }
+.hud-ul { left: 6%; bottom: 7%; }
+.hud-ur { right: 6%; bottom: 7%; }
+.hud .rec { display: inline-block; width: .7em; height: .7em; border-radius: 50%; background: #ff3b3b; margin-right: .45em; vertical-align: -.05em; animation: rec 1.2s steps(2, start) infinite; }
+@keyframes rec { to { visibility: hidden; } }
+.hud-ecken { inset: 4%; }
+.hud-ecken, .hud-ecken::before, .hud-ecken::after { position: absolute; }
+.hud-ecken { background:
+  linear-gradient(var(--eis), var(--eis)) left top / 22px 2px no-repeat, linear-gradient(var(--eis), var(--eis)) left top / 2px 22px no-repeat,
+  linear-gradient(var(--eis), var(--eis)) right top / 22px 2px no-repeat, linear-gradient(var(--eis), var(--eis)) right top / 2px 22px no-repeat,
+  linear-gradient(var(--eis), var(--eis)) left bottom / 22px 2px no-repeat, linear-gradient(var(--eis), var(--eis)) left bottom / 2px 22px no-repeat,
+  linear-gradient(var(--eis), var(--eis)) right bottom / 22px 2px no-repeat, linear-gradient(var(--eis), var(--eis)) right bottom / 2px 22px no-repeat; }
+.hud-ecken::before { content: ""; left: 50%; top: 50%; width: 26px; height: 26px; margin: -13px 0 0 -13px; border: 1px solid rgba(108,195,238,.55); border-radius: 50%; }
+.laborclip figcaption { display: flex; justify-content: space-between; margin-top: .5rem; font-family: var(--mono); font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; color: var(--gedimmt); }
+.laborclip figcaption b { color: var(--gelb); font-weight: 400; }
+/* Maker-Kopf: worum es geht */
+.maker-held { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
+.maker-held h1 { font-size: clamp(1.7rem, 4.4vw, 3.2rem); }
+@media (max-width: 900px) { .maker-held { grid-template-columns: 1fr; } }
+.du-wir { display: grid; grid-template-columns: 1fr 1fr; border: 2px solid var(--eis); background: var(--flaeche); }
+.du-wir > div { padding: 1rem 1.1rem 1.1rem; }
+.du-wir > div + div { border-left: 2px solid var(--eis); background: rgba(108,195,238,.08); }
+.du-wir ul { list-style: none; margin: .5rem 0 0; padding: 0; }
+.du-wir li { padding: .38rem 0; border-top: 1px solid var(--linie); font-size: .9rem; color: var(--text); }
+.du-wir > div + div .hinweis { color: var(--gelb); }
+@media (max-width: 420px) { .du-wir { grid-template-columns: 1fr; } .du-wir > div + div { border-left: 0; border-top: 2px solid var(--eis); } }
+.faehigkeiten { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 900px) { .faehigkeiten { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .faehigkeiten { grid-template-columns: 1fr; } }
+.faehigkeit.software { background: var(--gelb); }
+.faehigkeit.software p { color: var(--tinte); }
+/* Erinnerung: Karton + Toni */
+.karton-zeile { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
+@media (max-width: 900px) { .karton-zeile { grid-template-columns: 1fr; } }
+.kartonbild { background: #fff; border: 3px solid var(--tinte); box-shadow: 8px 8px 0 var(--orange); padding: .5rem .5rem .4rem; }
+.kartonbild img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.kartonbild figcaption { display: flex; justify-content: space-between; margin-top: .4rem; padding-top: .4rem; border-top: 2px solid var(--tinte); font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: .85rem; }
+.kartonbild figcaption b { color: var(--orange); }
+.kartonbild { padding: 0; }
+.kartonbild figcaption { margin: 0; padding: .45rem .7rem; }
+/* Teileliste: einheitliche, größere Mini-Bilder */
+.teileliste { padding: .4rem 1.1rem .8rem; column-gap: 2.6rem; }
+.teileliste li { gap: .9rem; padding: .6rem 0; }
+.teileliste img { width: 72px; height: 54px; object-fit: cover; background: #eef1f4; border-radius: 3px; }
+.teileliste b { font-family: var(--display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: .9rem; letter-spacing: .02em; }
+/* Technische Daten als Kennzahlen statt Tabelle */
+.kennzahlen { display: grid; grid-template-columns: repeat(4, 1fr); }
+.kennzahl { padding: 1.3rem 1.3rem 1.4rem; border-right: 1px solid #e3ddd0; border-bottom: 1px solid #e3ddd0; display: flex; flex-direction: column; gap: .2rem; }
+.kennzahl:nth-child(4n) { border-right: 0; }
+.kz-wert { display: flex; align-items: baseline; gap: .3rem; line-height: 1; }
+.kz-wert b { font-family: var(--display); font-style: italic; font-weight: 900; font-size: clamp(2rem, 3.4vw, 2.8rem); color: var(--tinte); letter-spacing: -.01em; }
+.kz-wert small { font-family: var(--display); font-style: italic; font-weight: 800; font-size: 1.05rem; color: var(--orange); text-transform: uppercase; }
+.kz-name { margin-top: .45rem; font-family: var(--mono); font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: #1f7fb6; }
+.kz-detail { font-size: .86rem; color: var(--tinte-gedimmt); line-height: 1.4; }
+@media (max-width: 900px) { .kennzahlen { grid-template-columns: repeat(2, 1fr); } .kennzahl:nth-child(4n) { border-right: 1px solid #e3ddd0; } .kennzahl:nth-child(2n) { border-right: 0; } }

@@ -16,6 +16,7 @@
     ["index.html#bausatz", "Bausatz", "The Kit", "bausatz"],
     ["index.html#lernen", "Lernen", "Learning", "lernen"],
     ["index.html#technik", "Technik", "Specs", "technik"],
+    ["maker.html", "Maker", "Makers", "maker"],
     ["devlog.html", "Devlog", "Devlog", "devlog"],
     ["faq.html", "FAQ", "FAQ", "faq"],
     ["presse.html", "Presse", "Press", "presse"]
@@ -54,7 +55,8 @@
       '<li><a href="index.html#bausatz" data-en="The kit">Der Bausatz</a></li>' +
       '<li><a href="index.html#lernen" data-en="How he learns">Wie er lernt</a></li>' +
       '<li><a href="index.html#technik" data-en="Specifications">Technische Daten</a></li>' +
-      '<li><a href="index.html#reservieren" data-en="Reserve">Reservieren</a></li></ul></div>' +
+      '<li><a href="index.html#reservieren" data-en="Reserve">Reservieren</a></li>' +
+      '<li><a href="maker.html" data-en="Boards for makers">Platinen für Maker</a></li></ul></div>' +
       '<div><h4 data-en="Company">Unternehmen</h4><ul>' +
       '<li><a href="devlog.html">Devlog</a></li><li><a href="faq.html">FAQ</a></li>' +
       '<li><a href="presse.html" data-en="Press kit">Presse</a></li>' +
@@ -153,6 +155,16 @@
       document.querySelectorAll(".galerie img[data-stil]").forEach(function (img) {
         img.src = img.dataset.stil.replace("{stil}", stil);
       });
+    });
+  });
+
+  /* ---------- Laborkamera-Overlay: Zeitanzeige aus dem Video ---------- */
+  document.querySelectorAll(".laborbild").forEach(function (b) {
+    var v = b.querySelector("video"), z = b.querySelector("[data-zeit]");
+    if (!v || !z) return;
+    v.addEventListener("timeupdate", function () {
+      var t = Math.floor(v.currentTime || 0);
+      z.textContent = ("0" + Math.floor(t / 60)).slice(-2) + ":" + ("0" + (t % 60)).slice(-2);
     });
   });
 
