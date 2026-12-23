@@ -5,10 +5,10 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Devlog – 4NT-ØN · Good Time Robotics</title>
-<meta name="description" content="Entwicklungstagebuch von 4NT-ØN: Konstruktion, Training, Prüfstand." data-en-content="Development log of 4NT-ØN: design, training, test bench.">
+<meta name="description" content="Entwicklungstagebuch von 4NT-ØN: Konstruktion, Training und echte Aufnahmen." data-en-content="Development log of 4NT-ØN: design, training and real footage.">
 <meta name="theme-color" content="#0c141b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/stil.css?v=20261221m">
+<link rel="stylesheet" href="css/stil.css?v=20261223a">
 </head>
 <body data-seite="devlog">
 <a class="sr" href="#inhalt">Zum Inhalt</a>
@@ -21,6 +21,49 @@
 </div></section>
 
 <section class="abschnitt"><div class="innen text">
+
+<article class="eintrag">
+  <time datetime="2026-12-22">22.12.2026</time>
+  <h2><span class="chrom" data-en="Toni walks on his own">Toni läuft frei</span></h2>
+  <p data-en="58 days after the first draft, Toni walks through the living room without a harness. His steps are still small, but they are his own: nobody programmed them, he learned them in simulation.">58 Tage nach dem ersten Entwurf läuft Toni ohne Halter durch das Wohnzimmer. Seine Schritte sind noch klein, aber sie gehören ihm: Niemand hat sie programmiert, er hat sie in der Simulation gelernt.</p>
+  <figure class="clip"><video data-src="assets/video/2212_lauf.mp4" poster="assets/video/2212_lauf.jpg" muted loop playsinline controls preload="none" width="1280" height="720" aria-label="Toni läuft durch ein Wohnzimmer auf die Kamera zu, links ein Labrador, rechts eine Katze" data-en-aria-label="Toni walks through a living room towards the camera, a labrador on the left, a cat on the right"></video><figcaption><span data-en="Towards the camera, between dog and cat">Zwischen Hund und Katze auf die Kamera zu</span><b data-en="Real footage · floor retouched">Echte Aufnahme · Boden retuschiert</b></figcaption></figure>
+  <p data-en="And he meets the family. Toni looks at people, dogs and cats and talks to them. Alfred takes a very close look back.">Und er trifft die Familie. Toni schaut Menschen, Hunde und Katzen an und spricht mit ihnen. Alfred schaut sehr genau zurück.</p>
+  <figure class="clip"><video data-src="assets/video/2212_hund.mp4" poster="assets/video/2212_hund.jpg" muted loop playsinline controls preload="none" width="1280" height="720" aria-label="Ein Labrador mit rosa Schwimmring beschnuppert den stehenden Roboter" data-en-aria-label="A labrador with a pink swim ring sniffs at the standing robot"></video><figcaption><span data-en="Alfred sniffs at Toni">Alfred beschnuppert Toni</span><b data-en="Real footage · floor retouched">Echte Aufnahme · Boden retuschiert</b></figcaption></figure>
+</article>
+
+<article class="eintrag">
+  <time datetime="2026-12-21">21.12.2026</time>
+  <h2><span class="chrom" data-en="Our own circuit boards">Unsere eigenen Platinen</span></h2>
+  <p data-en="No more tangle of wires: head and body get their own boards, ΕΓΚΕΦΑΛΟΣ and ΣΩΜΑ. They carry the power supply for the Raspberry Pi, three servo buses, the motion sensor and the connectors for sound, light and distance sensors. The designs are finished; next we build and test the first samples.">Schluss mit dem Kabelgewirr: Kopf und Rumpf bekommen eigene Platinen, ΕΓΚΕΦΑΛΟΣ und ΣΩΜΑ. Auf ihnen sitzen die Stromversorgung für den Raspberry Pi, drei Servo-Busse, der Lagesensor und die Anschlüsse für Ton, Licht und Abstandssensoren. Die Entwürfe sind fertig, als Nächstes bauen und testen wir die ersten Muster.</p>
+  <p data-en="More on the <a href='maker.html'>maker page</a>.">Mehr dazu auf der <a href="maker.html">Maker-Seite</a>.</p>
+  <img src="assets/img/platinen/toni_set.jpg" alt="Kopfplatine und Rumpfplatine von Toni, schwarz mit weißem Druck" data-en-alt="Toni's head board and body board, black with white print" loading="lazy" width="1200" height="771">
+</article>
+
+<article class="eintrag">
+  <time datetime="2026-12-20">20.12.2026</time>
+  <h2><span class="chrom" data-en="Off by 8.7 degrees">8,7 Grad daneben</span></h2>
+  <p data-en="In simulation everything worked, in reality Toni tipped backwards. The cause was small: the hip zero point was off by 8.7 degrees. He had been standing on his heels all along, and we were looking for the mistake in the training.">In der Simulation lief alles, in echt kippte Toni nach hinten. Die Ursache war klein: Der Nullpunkt der Hüfte war um 8,7 Grad verstellt. Er stand die ganze Zeit auf den Fersen, und wir haben den Fehler im Training gesucht.</p>
+  <figure class="clip hoch"><video data-src="assets/video/1912_hund_schlaeft.mp4" poster="assets/video/1912_hund_schlaeft.jpg" muted loop playsinline controls preload="none" width="720" height="900" aria-label="Toni geht durchs Zimmer, im Vordergrund schläft ein Labrador mit Halskragen" data-en-aria-label="Toni walks across the room while a labrador with a cone sleeps in the foreground"></video><figcaption><span data-en="19 Dec: walking practice, Alfred sleeps through it">19.12.: Lauftraining, Alfred verschläft es</span><b data-en="Real footage">Echte Aufnahme</b></figcaption></figure>
+</article>
+
+<article class="eintrag">
+  <time datetime="2026-12-07">07.12.2026</time>
+  <h2><span class="chrom" data-en="He dances">Er tanzt</span></h2>
+  <p data-en="Toni listens to music through his microphones, looks for the beat and moves to it. It takes him a few seconds to find it. Then his whole body sways, without losing his feet.">Toni hört Musik über seine Mikrofone, sucht den Takt und bewegt sich dazu. Bis er ihn gefunden hat, dauert es ein paar Sekunden. Dann wippt er mit dem ganzen Körper, ohne die Füße zu verlieren.</p>
+  <figure class="clip hoch"><video data-src="assets/video/0712_tanzen.mp4" poster="assets/video/0712_tanzen.jpg" muted loop playsinline controls preload="none" width="720" height="774" aria-label="Toni wippt auf einer Werkbank mit dem ganzen Körper" data-en-aria-label="Toni sways with his whole body on a workbench"></video><figcaption><span data-en="Toni sways to the beat">Toni wippt im Takt</span><b data-en="Real footage · no sound">Echte Aufnahme · ohne Ton</b></figcaption></figure>
+</article>
+
+<article class="eintrag">
+  <time datetime="2026-12-06">06.12.2026</time>
+  <h2><span class="chrom" data-en="The same knee, five times">Fünfmal dasselbe Knie</span></h2>
+  <p data-en="The same knee servo has failed for the fifth time. Every footfall hits the gears with shocks they were not built for. The fix: a small coupling with soft pads now sits between servo and shin and absorbs the shock. It also goes into the simulation, so that Toni learns to walk with it.">Zum fünften Mal ist derselbe Knie-Servo kaputt. Beim Aufsetzen treffen Stöße das Getriebe, für die es nicht gebaut ist. Die Lösung: Zwischen Servo und Unterschenkel sitzt jetzt eine kleine Kupplung mit weichen Polstern, die den Stoß abfängt. Und sie wandert auch in die Simulation, damit Toni lernt, mit ihr zu laufen.</p>
+</article>
+
+<article class="eintrag">
+  <time datetime="2026-11-21">21.11.2026</time>
+  <h2><span class="chrom" data-en="“Toni?”">„Toni?“</span></h2>
+  <p data-en="He now has a name, and he answers to it. Say “Toni” and you get a reply, in his own voice and with his own opinion. The ring in his eye shows when he is listening.">Er hat jetzt einen Rufnamen, und er hört darauf. Wer „Toni“ sagt, bekommt eine Antwort, mit eigener Stimme und eigener Meinung. Der Augenring zeigt, ob er gerade zuhört.</p>
+</article>
 
 <article class="eintrag">
   <time datetime="2026-11-10">10.11.2026</time>
@@ -45,12 +88,13 @@
   <time datetime="2026-10-29">29.10.2026</time>
   <h2><span class="chrom" data-en="Standing up from any position">Aufstehen aus jeder Lage</span></h2>
   <p data-en="After about 4,000 training iterations came the breakthrough: in simulation 4NT-ØN now stands up from his back, his belly and from sitting – in 128 out of 128 trials each, from his back in under two seconds. No arms, just legs and balance.">Nach rund 4.000 Trainingsdurchläufen kam der Durchbruch: In der Simulation steht 4NT-ØN jetzt aus Rückenlage, Bauchlage und aus dem Sitz auf – jeweils in 128 von 128 Versuchen, aus der Rückenlage in unter zwei Sekunden. Ohne Arme, nur mit Beinen und Balance.</p>
+  <figure class="clip"><video data-src="assets/video/2910_sim_aufstehen.mp4" poster="assets/video/2910_sim_aufstehen.jpg" muted loop playsinline controls preload="none" width="960" height="720" aria-label="Simulation: Der Roboter zappelt am Boden, rollt sich, macht Kopfstand und steht schließlich auf" data-en-aria-label="Simulation: the robot flails on the ground, rolls over, does a headstand and finally stands up"></video><figcaption><span data-en="From the first failed attempts to the breakthrough">Von den ersten Fehlversuchen bis zum Durchbruch</span><b data-en="Simulation">Simulation</b></figcaption></figure>
 </article>
 
 </div></section>
 </main>
 <footer id="fuss"></footer>
 <script src="js/config.js"></script>
-<script src="js/seite.js?v=20261221f"></script>
+<script src="js/seite.js?v=20261223a"></script>
 </body>
 </html>

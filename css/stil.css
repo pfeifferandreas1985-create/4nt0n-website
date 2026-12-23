@@ -487,3 +487,9 @@ p { margin: 0 0 1rem; }
 .kz-name { margin-top: .45rem; font-family: var(--mono); font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: #1f7fb6; }
 .kz-detail { font-size: .86rem; color: var(--tinte-gedimmt); line-height: 1.4; }
 @media (max-width: 900px) { .kennzahlen { grid-template-columns: repeat(2, 1fr); } .kennzahl:nth-child(4n) { border-right: 1px solid #e3ddd0; } .kennzahl:nth-child(2n) { border-right: 0; } }
+/* Devlog: Videos */
+.clip { margin: 1.1rem 0 1.4rem; border: 1px solid var(--linie); background: #000; }
+.clip video { width: 100%; height: auto; display: block; }
+.clip.hoch { max-width: 440px; }
+.clip figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem 1rem; padding: .55rem .8rem; background: var(--flaeche); font-size: .88rem; color: var(--text); }
+.clip figcaption b { font-family: var(--mono); font-weight: 400; font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--gelb); align-self: center; }

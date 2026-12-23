@@ -8,7 +8,7 @@
 <meta name="description" content="Häufige Fragen zu 4NT-ØN: Bausatz, Preis, Lieferung, Sicherheit, Datenschutz, Haustiere." data-en-content="Frequently asked questions about 4NT-ØN: kit, price, delivery, safety, privacy, pets.">
 <meta name="theme-color" content="#0c141b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/stil.css?v=20261221m">
+<link rel="stylesheet" href="css/stil.css?v=20261223a">
 </head>
 <body data-seite="faq">
 <a class="sr" href="#inhalt">Zum Inhalt</a>
@@ -24,7 +24,7 @@
 
 <h2><span class="chrom" data-en="The kit">Der Bausatz</span></h2>
 <details><summary data-en="What exactly is 4NT-ØN?">Was genau ist 4NT-ØN?</summary><div class="antwort">
-<p data-en="A bipedal AI droid, 43.5&nbsp;cm tall, with 13 joints, a camera eye, microphones and a speaker. You build him yourself from a kit. He learns how to move through reinforcement learning in simulation; his brain for speech and memory runs on a local server in your home.">Ein zweibeiniger KI-Droide, 43,5&nbsp;cm groß, mit 13 Gelenken, einem Kamera-Auge, Mikrofonen und Lautsprecher. Du baust ihn selbst aus einem Bausatz. Das Bewegen lernt er per Reinforcement Learning in der Simulation; sein Gehirn für Sprache und Gedächtnis läuft auf einem lokalen Server bei dir zu Hause.</p></div></details>
+<p data-en="A bipedal AI droid, 43.5&nbsp;cm tall, with 13 joints, a camera eye, microphones and a speaker. You build him yourself from a kit. He learns how to move through reinforcement learning in simulation; his brain for speech and memory is to run on a local server in your home.">Ein zweibeiniger KI-Droide, 43,5&nbsp;cm groß, mit 13 Gelenken, einem Kamera-Auge, Mikrofonen und Lautsprecher. Du baust ihn selbst aus einem Bausatz. Das Bewegen lernt er per Reinforcement Learning in der Simulation; sein Gehirn für Sprache und Gedächtnis soll auf einem lokalen Server bei dir zu Hause laufen.</p></div></details>
 
 <details><summary data-en="Why a kit and not a finished robot?">Warum ein Bausatz und kein fertiger Roboter?</summary><div class="antwort">
 <p data-en="Because building is half the fun – just like with the RC kits of the 90s. Whoever built him knows him: every screw, every cable route. That makes repairs and upgrades easy, and you understand what is happening inside.">Weil das Bauen die Hälfte des Spaßes ist – wie bei den RC-Bausätzen der 90er. Wer ihn gebaut hat, kennt ihn: jede Schraube, jeden Kabelweg. Das macht Reparaturen und Umbauten leicht, und du verstehst, was in ihm passiert.</p></div></details>
@@ -53,7 +53,7 @@
 
 <h2><span class="chrom" data-en="Technology">Technik</span></h2>
 <details><summary data-en="Does he need the internet or a cloud?">Braucht er Internet oder eine Cloud?</summary><div class="antwort">
-<p data-en="No cloud. Walking and reflexes run on the robot itself. Speech and memory come from Boo., a local AI server in your home network. Camera images and voice stay in your house. The Boo. server is still in development.">Keine Cloud. Laufen und Reflexe laufen auf dem Roboter selbst. Sprache und Gedächtnis kommen von Boo., einem lokalen KI-Server in deinem Heimnetz. Kamerabilder und Stimme bleiben in deinem Haus. Der Boo. Server ist noch in Entwicklung.</p></div></details>
+<p data-en="Walking and reflexes run on the robot itself, without internet. The goal: conversations run in your own home. In the prototype we still use an external service for this. The local AI server Boo. is still in development.">Laufen und Reflexe laufen auf dem Roboter selbst, ohne Internet. Ziel: Gespräche laufen bei dir zu Hause. Im Prototyp nutzen wir dafür noch einen externen Dienst. Der lokale KI-Server Boo. ist noch in Entwicklung.</p></div></details>
 
 <details><summary data-en="How does he learn to walk?">Wie lernt er laufen?</summary><div class="antwort">
 <p data-en="Through reinforcement learning: 4,096 virtual copies practise in parallel in the MuJoCo physics simulation and are rewarded for good movements. Because every servo is measured on a test bench, the simulation behaves like the real motors. The trained policy is then transferred to the robot.">Per Reinforcement Learning: 4.096 virtuelle Kopien üben gleichzeitig in der Physiksimulation MuJoCo und werden für gute Bewegungen belohnt. Weil jeder Servo am Prüfstand vermessen wird, verhält sich die Simulation wie die echten Motoren. Die trainierte Strategie kommt anschließend auf den Roboter.</p></div></details>
@@ -72,7 +72,7 @@
 <p data-en="That is a design goal from day one: he trains in simulation with a virtual labrador and cat, keeps his distance with four distance sensors and is designed to fall over harmlessly when bumped. Tests with real animals follow on the prototype.">Das ist ein Entwicklungsziel vom ersten Tag an: Er trainiert in der Simulation mit einem virtuellen Labrador und einer Katze, hält mit vier Abstandssensoren Abstand und soll bei einem Stups harmlos umfallen und wieder aufstehen. Tests mit echten Tieren folgen am Prototyp.</p></div></details>
 
 <details><summary data-en="What about privacy? He has a camera and microphones.">Und der Datenschutz? Er hat Kamera und Mikrofone.</summary><div class="antwort">
-<p data-en="Images and audio are processed on your own Boo. server at home, not by us and not in a cloud. You decide what is stored.">Bilder und Ton verarbeitet dein eigener Boo. Server zu Hause, nicht wir und keine Cloud. Was gespeichert wird, entscheidest du.</p></div></details>
+<p data-en="The goal is that your own Boo. server at home processes images and audio, and that you decide what is stored. In the prototype we still use an external service for conversations.">Unser Ziel: Bilder und Ton verarbeitet dein eigener Boo. Server zu Hause, und du entscheidest, was gespeichert wird. Im Prototyp nutzen wir für Gespräche noch einen externen Dienst.</p></div></details>
 
 <p style="margin-top:2.4rem" data-en="Your question is missing? Write to us:">Deine Frage fehlt? Schreib uns:</p>
 <p data-email data-betreff="Frage zu 4NT-ØN"></p>
@@ -80,6 +80,6 @@
 </main>
 <footer id="fuss"></footer>
 <script src="js/config.js"></script>
-<script src="js/seite.js?v=20261221f"></script>
+<script src="js/seite.js?v=20261223a"></script>
 </body>
 </html>
