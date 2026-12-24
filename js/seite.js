@@ -14,6 +14,7 @@
   /* ---------- Kopf und Fuß ---------- */
   var NAV = [
     ["index.html#bausatz", "Bausatz", "The Kit", "bausatz"],
+    ["funktionen.html", "Funktionen", "Features", "funktionen"],
     ["index.html#lernen", "Lernen", "Learning", "lernen"],
     ["index.html#technik", "Technik", "Specs", "technik"],
     ["maker.html", "Maker", "Makers", "maker"],
@@ -54,6 +55,7 @@
       '<p style="margin-top:1rem" data-en="Robot kits for people who never stopped building. Designed in Germany.">Roboter-Bausätze für alle, die nie aufgehört haben zu bauen. Entwickelt in Deutschland.</p></div>' +
       '<div><h4>4NT-ØN</h4><ul>' +
       '<li><a href="index.html#bausatz" data-en="The kit">Der Bausatz</a></li>' +
+      '<li><a href="funktionen.html" data-en="Features">Funktionen</a></li>' +
       '<li><a href="index.html#lernen" data-en="How he learns">Wie er lernt</a></li>' +
       '<li><a href="index.html#technik" data-en="Specifications">Technische Daten</a></li>' +
       '<li><a href="index.html#reservieren" data-en="Reserve">Reservieren</a></li>' +
