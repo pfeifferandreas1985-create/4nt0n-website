@@ -8,7 +8,7 @@
 <meta name="description" content="Was Toni schon kann, was gerade getestet wird und was als Nächstes kommt." data-en-content="What Toni can already do, what is being tested and what comes next.">
 <meta name="theme-color" content="#0c141b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/stil.css?v=20261224c">
+<link rel="stylesheet" href="css/stil.css?v=20261224d">
 </head>
 <body data-seite="funktionen">
 <a class="sr" href="#inhalt">Zum Inhalt</a>
@@ -38,7 +38,7 @@
   </ul>
 
   <div class="funktion">
-    <figure class="clip"><video data-src="assets/video/2212_lauf.mp4" poster="assets/video/2212_lauf.jpg" muted loop playsinline controls preload="none" width="1280" height="720" aria-label="Toni läuft durch ein Wohnzimmer auf die Kamera zu" data-en-aria-label="Toni walks through a living room towards the camera"></video><figcaption><span data-en="22 December: walking freely across the living room">22. Dezember: frei durchs Wohnzimmer</span><b data-en="Real footage · floor retouched">Echte Aufnahme · Boden retuschiert</b></figcaption></figure>
+    <figure class="clip"><video data-src="assets/video/2212_lauf.mp4?v=2" poster="assets/video/2212_lauf.jpg?v=2" muted loop playsinline controls preload="none" width="1280" height="720" aria-label="Toni läuft durch ein Wohnzimmer auf die Kamera zu" data-en-aria-label="Toni walks through a living room towards the camera"></video><figcaption><span data-en="22 December: walking freely across the living room">22. Dezember: frei durchs Wohnzimmer</span><b data-en="Real footage · floor retouched">Echte Aufnahme · Boden retuschiert</b></figcaption></figure>
     <h3 data-en="He moves">Er bewegt sich</h3>
     <ul class="koennen"><li><h4 data-en="Walking">Gehen</h4><p data-en="Walks freely across the room. Still with small steps, learned in simulation.">Läuft frei durchs Zimmer. Noch mit kleinen Schritten, gelernt in der Simulation.</p></li><li><h4 data-en="Avoiding obstacles">Hindernissen ausweichen</h4><p data-en="If something is in his way, he stops, measures again and turns away.">Steht etwas im Weg, stoppt er, misst nach und dreht sich weg.</p></li><li><h4 data-en="Getting up">Aufstehen</h4><p data-en="In November he got up from his belly three times out of three. From his back so far only in simulation.">Im November kam er dreimal von dreimal aus der Bauchlage hoch. Aus der Rückenlage bisher nur in der Simulation.</p></li><li><h4 data-en="Standing and sitting">Stehen und Sitzen</h4><p data-en="Keeps his balance and sits down. He likes a backrest when sitting.">Hält das Gleichgewicht und setzt sich hin. Beim Sitzen mag er eine Lehne.</p></li><li><h4 data-en="Gestures">Gesten</h4><p data-en="Nodding, looking around, wiggling, whatever fits the moment.">Nicken, umschauen, wackeln, passend zur Situation.</p></li></ul>
   </div>
@@ -55,23 +55,26 @@
 </div></section>
 
 <!-- ===== Stufe 2 ===== -->
-<section class="abschnitt papier stufe2" id="test" aria-labelledby="test-titel"><div class="innen">
+<section class="abschnitt stufe2" id="test" aria-labelledby="test-titel"><div class="innen">
   <p class="kicker" data-en="Programmed, only tested on the PC so far">Programmiert, bisher nur am PC getestet</p>
   <h2 id="test-titel"><span class="chrom" data-en="Being tested.">Im Test.</span></h2>
-  <div class="karten-held">
-    <div class="karten"><img src="assets/img/funktionen/karte_vor.png" alt="Befehlskarte VOR" data-en-alt="Command card VOR (forward)" loading="lazy" width="530" height="753"><img src="assets/img/funktionen/karte_wenn_hund.png" alt="Befehlskarte WENN HUND" data-en-alt="Command card WENN HUND (if dog)" loading="lazy" width="530" height="753"><img src="assets/img/funktionen/karte_leckerli.png" alt="Befehlskarte LECKERLI" data-en-alt="Command card LECKERLI (treat)" loading="lazy" width="530" height="753"><img src="assets/img/funktionen/karte_tanzen.png" alt="Befehlskarte TANZEN" data-en-alt="Command card TANZEN (dance)" loading="lazy" width="530" height="753"><img src="assets/img/funktionen/karte_los.png" alt="Befehlskarte LOS" data-en-alt="Command card LOS (go)" loading="lazy" width="530" height="753"></div>
-    <div>
-      <p class="griech">ΓΡΑΜΜΑΤΑ</p>
-      <h3 data-en="Programming with cards">Programmieren mit Karten</h3>
-      <p data-en="Hold up the cards, show LOS (“go”) at the end. No screen, no computer. There are 16 cards, so children can join in too.">Karten vor die Kamera halten, zum Schluss LOS zeigen. Kein Bildschirm, kein Computer. Es gibt 16 Karten, da können auch Kinder mitmachen.</p>
-      <p data-en="<b>Where we are:</b> reading the cards aloud works on the PC. Carrying them out is what we build next."><b>So weit sind wir:</b> Das Vorlesen der Karten klappt am PC. Das Ausführen bauen wir als Nächstes.</p>
-    </div>
-  </div>
   <ul class="drei">
     <li><h3 data-en="Diary">Tagebuch</h3><p data-en="Notes down who he has met, animals and people. The photos stay at home.">Hält fest, wen er getroffen hat, Tiere und Menschen. Die Fotos bleiben zu Hause.</p></li>
     <li><h3 data-en="Photographer">Fotograf</h3><p data-en="Looks for faces, counts down and takes the picture.">Sucht Gesichter, zählt herunter und macht das Foto.</p></li>
     <li><h3 data-en="Following on foot">Zu Fuß folgen</h3><p data-en="Walks after you and stops before he bumps into you.">Läuft dir hinterher und hält an, bevor er dich anrempelt.</p></li>
   </ul>
+</div></section>
+
+<!-- ===== Karten (eigener Bereich, Status: im Test) ===== -->
+<section class="abschnitt papier" id="karten" aria-labelledby="karten-titel"><div class="innen">
+  <p class="kicker" data-en="ΓΡΑΜΜΑΤΑ · Being tested">ΓΡΑΜΜΑΤΑ · Im Test</p>
+  <h2 id="karten-titel"><span class="chrom" data-en="Programming with cards.">Programmieren mit Karten.</span></h2>
+  <p class="lead" data-en="Hold up the cards, show LOS (“go”) at the end. No screen, no computer.">Karten vor die Kamera halten, zum Schluss LOS zeigen. Kein Bildschirm, kein Computer.</p>
+  <div class="karten"><img src="assets/img/funktionen/karte_vor.png" alt="Befehlskarte VOR" data-en-alt="Command card VOR (forward)" loading="lazy" width="530" height="753"><img src="assets/img/funktionen/karte_wenn_hund.png" alt="Befehlskarte WENN HUND" data-en-alt="Command card WENN HUND (if dog)" loading="lazy" width="530" height="753"><img src="assets/img/funktionen/karte_leckerli.png" alt="Befehlskarte LECKERLI" data-en-alt="Command card LECKERLI (treat)" loading="lazy" width="530" height="753"><img src="assets/img/funktionen/karte_tanzen.png" alt="Befehlskarte TANZEN" data-en-alt="Command card TANZEN (dance)" loading="lazy" width="530" height="753"><img src="assets/img/funktionen/karte_los.png" alt="Befehlskarte LOS" data-en-alt="Command card LOS (go)" loading="lazy" width="530" height="753"></div>
+  <div class="karten-text">
+    <p data-en="<b>These five mean:</b> Walk forward. If you see a dog, give it a treat. Then dance. Go!"><b>Diese fünf heißen:</b> Lauf vor. Siehst du einen Hund, gib ihm ein Leckerli. Dann tanz. Los!</p>
+    <p data-en="<b>Where we are:</b> Toni’s software reads the cards aloud on the PC. Carrying them out is what we build next. There are 16 cards, so children can join in too."><b>So weit sind wir:</b> Das Vorlesen der Karten klappt am PC. Das Ausführen bauen wir als Nächstes. Es gibt 16 Karten, da können auch Kinder mitmachen.</p>
+  </div>
 </div></section>
 
 <!-- ===== Stufe 3 ===== -->
@@ -86,6 +89,6 @@
 <footer id="fuss"></footer>
 <noscript><p style="text-align:center;padding:1rem"><a href="index.html">Start</a> · <a href="maker.html">Maker</a> · <a href="devlog.html">Devlog</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p></noscript>
 <script src="js/config.js"></script>
-<script src="js/seite.js?v=20261224c"></script>
+<script src="js/seite.js?v=20261224d"></script>
 </body>
 </html>
