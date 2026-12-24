@@ -82,7 +82,7 @@ p { margin: 0 0 1rem; }
 .kopf .knopf { font-size: .85rem; padding: .55em 1em; box-shadow: 3px 3px 0 var(--orange); }
 .menue { display: none; background: none; border: 0; color: var(--text); padding: .4rem; margin-left: auto; cursor: pointer; }
 .menue svg { width: 28px; height: 28px; }
-@media (max-width: 1180px) {
+@media (max-width: 1320px) {
   .menue { display: block; }
   .nav { display: none; position: absolute; top: 67px; left: 0; right: 0; background: var(--nacht); flex-direction: column; align-items: stretch; gap: 0; margin: 0; border-bottom: 3px solid var(--orange); }
   .nav.offen { display: flex; }
@@ -564,3 +564,20 @@ p { margin: 0 0 1rem; }
 .karten-text { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem clamp(28px, 4vw, 60px); } .karten-text p { margin: 0; }
 .stufe2 .drei p { color: var(--gedimmt); }
 @media (max-width: 700px) { .karten { grid-template-columns: repeat(6, 1fr); } .karten img { grid-column: span 2; } .karten img:nth-child(4) { grid-column: 2 / span 2; } .karten-text { grid-template-columns: 1fr; } }
+
+/* ---------- Educational ---------- */
+.edu-held { padding-bottom: clamp(24px, 3vw, 40px); }
+.edu-held h1 { margin: 0 0 1.2rem; font-family: var(--marke); font-style: normal; font-weight: 400; text-transform: uppercase; font-size: min(2.55vw, 1.8rem); line-height: 1.35; letter-spacing: .04em; color: var(--tinte); }
+.edu-name { letter-spacing: .06em; font-size: .95rem; }
+.edu-held .buehne-held { grid-template-columns: 1.15fr 1fr; } .edu-held img { max-width: 560px; justify-self: end; }
+.edu-paar { display: grid; grid-template-columns: 3fr 4fr; gap: 22px; margin-top: 2.4rem; }
+.edu-paar .clip { margin: 0; } .edu-paar video { width: 100%; height: auto; aspect-ratio: auto; }
+.edu-weg { list-style: none; counter-reset: weg; margin: clamp(36px, 5vw, 64px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2rem 26px; }
+.edu-weg li { counter-increment: weg; } .edu-weg li::before { content: counter(weg); display: block; font-family: var(--display); font-style: italic; font-weight: 900; font-size: 2.6rem; line-height: 1; color: var(--gelb); }
+.edu-weg h3 { margin: .6rem 0 .35rem; font-size: 1.12rem; hyphens: manual; } .edu-weg p { margin: 0; color: var(--gedimmt); }
+.edu-stand { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem clamp(28px, 5vw, 72px); margin: 2.2rem 0 1.8rem; } .edu-stand h3 { margin: 0 0 .5rem; } .edu-stand p { margin: 0; }
+.edu-stand .edu-preis { margin-top: 1.2rem; } .edu-preis b { display: block; font-family: var(--display); font-style: italic; font-weight: 900; font-size: 2.4rem; line-height: 1.1; }
+@media (max-width: 960px) { .edu-weg { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 820px) { .edu-held h1 { font-size: min(4.7vw, 1.8rem); } .edu-held .buehne-held, .edu-paar, .edu-stand { grid-template-columns: 1fr; } .edu-held img { justify-self: center; max-width: 420px; } }
+@media (max-width: 560px) { .edu-weg { grid-template-columns: 1fr; gap: 1.6rem; } }
+.edu-tausend { margin: 0 0 1.8rem; padding-left: 1rem; border-left: 4px solid var(--gelb); font-size: 1.1rem; }

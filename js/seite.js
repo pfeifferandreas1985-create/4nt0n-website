@@ -18,6 +18,7 @@
     ["index.html#lernen", "Lernen", "Learning", "lernen"],
     ["index.html#technik", "Technik", "Specs", "technik"],
     ["maker.html", "Maker", "Makers", "maker"],
+    ["educational.html", "Educational", "Educational", "educational"],
     ["accessoires.html", "Accessoires", "Accessories", "accessoires"],
     ["devlog.html", "Devlog", "Devlog", "devlog"],
     ["faq.html", "FAQ", "FAQ", "faq"],
@@ -60,6 +61,7 @@
       '<li><a href="index.html#technik" data-en="Specifications">Technische Daten</a></li>' +
       '<li><a href="index.html#reservieren" data-en="Reserve">Reservieren</a></li>' +
       '<li><a href="accessoires.html" data-en="Accessories">Accessoires</a></li>' +
+      '<li><a href="educational.html">Educational</a></li>' +
       '<li><a href="maker.html" data-en="Boards for makers">Platinen für Maker</a></li></ul></div>' +
       '<div><h4 data-en="Company">Unternehmen</h4><ul>' +
       '<li><a href="devlog.html">Devlog</a></li><li><a href="faq.html">FAQ</a></li>' +
@@ -110,6 +112,11 @@
 
   /* ---------- Kontaktadresse ---------- */
   function emails() {
+    /* Knopf mit vorausgefüllter E-Mail */
+    document.querySelectorAll("[data-mail]").forEach(function (el) {
+      var en = document.documentElement.lang === "en", d = el.dataset;
+      if (K.kontaktEmail) el.href = "mailto:" + K.kontaktEmail + "?subject=" + encodeURIComponent(en ? d.enBetreff : d.betreff) + "&body=" + encodeURIComponent((en ? d.enText : d.text).replace(/\n/g, "\r\n"));
+    });
     document.querySelectorAll("[data-email]").forEach(function (el) {
       if (K.kontaktEmail) {
         el.innerHTML = '<a href="mailto:' + K.kontaktEmail + (el.dataset.betreff ? "?subject=" + encodeURIComponent(el.dataset.betreff) : "") + '">' + K.kontaktEmail + "</a>";
