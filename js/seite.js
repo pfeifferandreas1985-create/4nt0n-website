@@ -17,6 +17,7 @@
     ["index.html#lernen", "Lernen", "Learning", "lernen"],
     ["index.html#technik", "Technik", "Specs", "technik"],
     ["maker.html", "Maker", "Makers", "maker"],
+    ["accessoires.html", "Accessoires", "Accessories", "accessoires"],
     ["devlog.html", "Devlog", "Devlog", "devlog"],
     ["faq.html", "FAQ", "FAQ", "faq"],
     ["presse.html", "Presse", "Press", "presse"]
@@ -56,6 +57,7 @@
       '<li><a href="index.html#lernen" data-en="How he learns">Wie er lernt</a></li>' +
       '<li><a href="index.html#technik" data-en="Specifications">Technische Daten</a></li>' +
       '<li><a href="index.html#reservieren" data-en="Reserve">Reservieren</a></li>' +
+      '<li><a href="accessoires.html" data-en="Accessories">Accessoires</a></li>' +
       '<li><a href="maker.html" data-en="Boards for makers">Platinen für Maker</a></li></ul></div>' +
       '<div><h4 data-en="Company">Unternehmen</h4><ul>' +
       '<li><a href="devlog.html">Devlog</a></li><li><a href="faq.html">FAQ</a></li>' +
