@@ -72,7 +72,7 @@
       '<li><a href="datenschutz.html" data-en="Privacy">Datenschutz</a></li></ul></div>' +
       "</div>" +
       '<div class="fuss-unten"><span>© 2026 Good Time Robotics · <span data-en="Images: renderings, simulation and real footage of the prototype.">Bilder: Renderings, Simulation und echte Aufnahmen des Prototyps.</span></span>' +
-      '<span><span data-en="Kinematics based on">Kinematik nach</span> <a href="https://github.com/apirrone/Open_Duck_Mini" rel="noopener">Open Duck Mini v2</a> (Apache-2.0) · <span data-en="Fonts">Schriften</span>: Exo 2, Lexend Zetta, IBM Plex (SIL OFL)</span>' +
+      '<span><span data-en="Fonts">Schriften</span>: Exo 2, Lexend Zetta, IBM Plex (SIL OFL)</span>' +
       '<span class="plakette" data-en="Best viewed with any browser · since 2026">Optimiert für jeden Browser · seit 2026</span></div></div>';
   }
 
