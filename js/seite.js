@@ -51,9 +51,10 @@
   if (fuss) {
     fuss.className = "fuss";
     fuss.innerHTML =
+      '<svg class="kabel" viewBox="0 0 1440 170" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 60 C 220 20 300 150 520 120 S 800 20 980 70 S 1290 150 1450 60" stroke="#18202433" stroke-width="5" transform="translate(2 5)" vector-effect="non-scaling-stroke"/><path d="M-10 60 C 220 20 300 150 520 120 S 800 20 980 70 S 1290 150 1450 60" stroke="#9c1f22" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>' +
       '<div class="innen"><div class="fuss-raster">' +
       '<div><div class="gtr">Good Time <span>Robotics</span></div>' +
-      '<p style="margin-top:1rem" data-en="Robot kits for people who never stopped building. Designed in Germany.">Roboter-Bausätze für alle, die nie aufgehört haben zu bauen. Entwickelt in Deutschland.</p></div>' +
+      '<p style="margin-top:1rem" data-en="4NT-ØN, the AI droid you build yourself. Developed in Germany.">4NT-ØN, der KI-Droide, den du selbst baust. Entwickelt in Deutschland.</p></div>' +
       '<div><h4>4NT-ØN</h4><ul>' +
       '<li><a href="index.html#bausatz" data-en="The kit">Der Bausatz</a></li>' +
       '<li><a href="funktionen.html" data-en="Features">Funktionen</a></li>' +
@@ -72,8 +73,7 @@
       '<li><a href="datenschutz.html" data-en="Privacy">Datenschutz</a></li></ul></div>' +
       "</div>" +
       '<div class="fuss-unten"><span>© 2026 Good Time Robotics · <span data-en="Images: renderings, simulation and real footage of the prototype.">Bilder: Renderings, Simulation und echte Aufnahmen des Prototyps.</span></span>' +
-      '<span><span data-en="Fonts">Schriften</span>: Exo 2, Lexend Zetta, IBM Plex (SIL OFL)</span>' +
-      '<span class="plakette" data-en="Best viewed with any browser · since 2026">Optimiert für jeden Browser · seit 2026</span></div></div>';
+      '<span><span data-en="Fonts">Schriften</span>: Lexend Zetta, IBM Plex (SIL OFL)</span></div></div>';
   }
 
   /* ---------- Wortmarke: Ø durch die Logo-Null ersetzen ---------- */
@@ -155,29 +155,6 @@
         });
     });
   }
-
-  /* ---------- Galerie Studio / Nacht ---------- */
-  document.querySelectorAll(".reiter").forEach(function (r) {
-    r.addEventListener("click", function (e) {
-      var b = e.target.closest("button");
-      if (!b) return;
-      r.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-selected", x === b ? "true" : "false"); });
-      var stil = b.dataset.stil;
-      document.querySelectorAll(".galerie img[data-stil]").forEach(function (img) {
-        img.src = img.dataset.stil.replace("{stil}", stil);
-      });
-    });
-  });
-
-  /* ---------- Laborkamera-Overlay: Zeitanzeige aus dem Video ---------- */
-  document.querySelectorAll(".laborbild").forEach(function (b) {
-    var v = b.querySelector("video"), z = b.querySelector("[data-zeit]");
-    if (!v || !z) return;
-    v.addEventListener("timeupdate", function () {
-      var t = Math.floor(v.currentTime || 0);
-      z.textContent = ("0" + Math.floor(t / 60)).slice(-2) + ":" + ("0" + (t % 60)).slice(-2);
-    });
-  });
 
   /* ---------- Videos erst laden und abspielen, wenn sie sichtbar sind ---------- */
   var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;

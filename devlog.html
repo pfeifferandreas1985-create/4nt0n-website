@@ -6,38 +6,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Devlog – 4NT-ØN · Good Time Robotics</title>
 <meta name="description" content="Entwicklungstagebuch von 4NT-ØN: Konstruktion, Training und echte Aufnahmen." data-en-content="Development log of 4NT-ØN: design, training and real footage.">
-<meta name="theme-color" content="#0c141b">
+<meta name="theme-color" content="#edf0f2">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/stil.css?v=20261227e">
+<link rel="stylesheet" href="css/stil.css?v=20261227f">
 </head>
 <body data-seite="devlog">
 <a class="sr" href="#inhalt">Zum Inhalt</a>
 <header id="kopf"></header>
 <main id="inhalt">
 <section class="seitenkopf"><div class="innen">
-  <p class="kicker" data-en="Development log">Entwicklungstagebuch</p>
-  <h1 class="chrom">Devlog</h1>
-  <p class="lead" style="margin-top:1rem" data-en="How 4NT-ØN comes into being – step by step, including the detours.">Wie 4NT-ØN entsteht – Schritt für Schritt, auch mit den Umwegen.</p>
+  <h1 data-en="Toni’s diary.">Tonis Tagebuch.</h1>
+  <p class="lead" data-en="How an idea becomes a droid. Detours included.">Wie aus einer Idee ein Droide wird. Mit allen Umwegen.</p>
 </div></section>
 
-<section class="abschnitt"><div class="innen text">
+<section class="abschnitt"><div class="innen text fliess">
 
 <article class="eintrag" id="trainingshalle">
   <time datetime="2026-12-27">27.12.2026</time>
-  <h2><span class="chrom" data-en="Who is calling?">Wer ruft da?</span></h2>
+  <h2 data-en="Who is calling?">Wer ruft da?</h2>
   <p data-en="Three people, a dog and a cat. One of them calls. Where should Toni go?">Drei Menschen, ein Hund und eine Katze. Einer ruft. Zu wem soll Toni gehen?</p>
   <p data-en="That is what he is practising right now, in simulation: go to the person who is calling and stop at a polite distance. First the man, then the woman, then the child. The dog and the cat are there too, but they are not calling. So he does not walk over to them.">Genau das übt er gerade in der Simulation: zu der Person gehen, die ruft, und mit höflichem Abstand anhalten. Erst der Mann, dann die Frau, dann das Kind. Hund und Katze sind auch dabei, aber sie rufen nicht. Also geht er nicht zu ihnen.</p>
-  <figure class="clip hoch"><video src="assets/video/2712_halle.mp4" poster="assets/video/2712_halle.jpg" playsinline controls preload="none" width="720" height="900" aria-label="Simulation: Toni geht in einer Trainingshalle nacheinander zu drei farbigen Figuren, die ihn rufen. Darunter seine simulierte Kamerasicht" data-en-aria-label="Simulation: in a training hall, Toni walks to three coloured figures who call him one after the other. Below, his simulated camera view"></video><figcaption><span data-en="Toni in the training hall, 60 seconds">Toni in der Trainingshalle, 60 Sekunden</span><b data-en="Simulation · with sound">Simulation · mit Ton</b></figcaption></figure>
   <p data-en="<b>Learned:</b> walking, gestures, whom he pays attention to and when he switches."><b>Gelernt:</b> Gehen, Gesten, wen er beachtet und wann er wechselt.</p>
   <p data-en="<b>Fixed rules:</b> approaching, stopping and the order of his gestures."><b>Feste Regeln:</b> Hingehen, Anhalten und die Reihenfolge seiner Gesten.</p>
   <p data-en="<b>Scripted:</b> who calls and when. The people do not react to Toni."><b>Vorgegeben:</b> wer wann ruft. Die Personen reagieren nicht auf Toni.</p>
-  <p data-en="The lower picture shows what Toni would see with a wide-angle camera. We are planning that camera; it is not installed yet. The coloured boxes come from the simulator, not from real recognition. The real Toni cannot do this task yet. Two people call at the same time: who should he go to?">Das untere Bild zeigt, was Toni mit einer Weitwinkelkamera sehen würde. Diese Kamera ist geplant und noch nicht eingebaut. Die farbigen Rahmen kommen aus dem Simulator, nicht aus einer echten Erkennung. Der echte Toni kann diese Aufgabe noch nicht. Und wenn zwei gleichzeitig rufen: Zu wem soll er gehen?</p>
-  <p class="hinweis" data-en="Furniture, ramp and door frame are scenery and not part of the physics simulation. Captions, displays and sound were added in editing.">Der Text im Video ist Englisch. Möbel, Rampe und Türrahmen sind Kulisse und nicht Teil der Physik-Simulation. Schrifttafeln, Anzeigen und Ton sind im Schnitt eingefügt.</p>
+  <p data-en="The real Toni cannot do this task yet. And if two people call at the same time: who should he go to?">Der echte Toni kann diese Aufgabe noch nicht. Und wenn zwei gleichzeitig rufen: Zu wem soll er gehen?</p>
 </article>
 
 <article class="eintrag" id="streuner">
   <time datetime="2026-12-27">27.12.2026</time>
-  <h2><span class="chrom" data-en="Stray Mode">Der Streuner-Modus</span></h2>
+  <h2 data-en="Stray Mode">Der Streuner-Modus</h2>
   <p data-en="What if a robot behaved like a dog in the park?">Was wäre, wenn sich ein Roboter wie ein Hund im Park benimmt?</p>
   <p data-en="Toni looks around. If someone pays attention to him, he walks over, keeps a polite distance and plays. If someone else keeps calling, he changes his mind. If something is in the way, he finds a way around. So far, all of this happens in simulation only.">Toni schaut sich um. Beachtet ihn jemand, läuft er hin, hält höflich Abstand und spielt. Ruft jemand anderes immer wieder, überlegt er es sich anders. Steht etwas im Weg, geht er drum herum. Alles davon passiert bisher nur in der Simulation.</p>
   <figure class="clip hoch"><video src="assets/video/2712_streuner.mp4" poster="assets/video/2712_streuner.jpg" playsinline controls preload="none" width="720" height="1280" aria-label="Simulation: Toni schaut sich zwischen vier Figuren um, läuft zu einer hin und weicht Säulen aus" data-en-aria-label="Simulation: Toni looks around between four figures, walks over to one of them and avoids pillars"></video><figcaption><span data-en="Toni in Stray Mode, 60 seconds">Toni im Streuner-Modus, 60 Sekunden</span><b data-en="Simulation · with sound">Simulation · mit Ton</b></figcaption></figure>
@@ -49,9 +46,9 @@
 
 <article class="eintrag" id="fussbau">
   <time datetime="2026-12-26">26.12.2026</time>
-  <h2><span class="chrom" data-en="Built by Anton,&nbsp;14">Gebaut von Anton,&nbsp;14</span></h2>
+  <h2 data-en="Built by Anton,&nbsp;14">Gebaut von Anton,&nbsp;14</h2>
   <p data-en="<b>Ad</b> · Toni is supported by PCBWay and Feetech."><b>Werbung</b> · Toni wird von PCBWay und Feetech unterstützt.</p>
-  <p data-en="Toni is going to be a kit. Like Lego, or like the RC kits of the 90s: open the box, read the manual, build it yourself. Except that this time the result walks.">Toni wird ein Bausatz. Wie Lego oder wie die RC-Bausätze der 90er: Karton auf, Anleitung lesen, selbst bauen. Nur dass das Ergebnis diesmal läuft.</p>
+  <p data-en="Toni is going to be a kit: open the box, read the manual, build it yourself. And in the end, the result walks.">Toni wird ein Bausatz: Karton auf, Anleitung lesen, selbst bauen. Und am Ende läuft das Ergebnis.</p>
   <p data-en="That makes the manual one of the most important parts of the whole robot. So we test it on the people it is made for. Our tester is Andi’s son Anton, 14. His task: Toni’s right foot. 10 parts, 12 screws, the manual on the screen.">Damit ist die Anleitung eines der wichtigsten Teile am ganzen Roboter. Also testen wir sie mit denen, für die sie gemacht ist. Unser Tester ist Andis Sohn Anton, 14. Seine Aufgabe: Tonis rechter Fuß. 10 Teile, 12 Schrauben, die Anleitung auf dem Bildschirm.</p>
   <figure class="clip hoch"><video src="assets/video/2612_fuss.mp4" poster="assets/video/2612_fuss.jpg" playsinline controls preload="none" width="720" height="1280" aria-label="Anton baut am Schreibtisch nach Anleitung Tonis rechten Fuß zusammen" data-en-aria-label="Anton assembles Toni’s right foot at a desk, following the manual"></video><figcaption><span data-en="Anton builds Toni’s foot, 58 seconds">Anton baut Tonis Fuß, 58 Sekunden</span><b data-en="Real footage · time-lapse, with sound">Echte Aufnahme · Zeitraffer, mit Ton</b></figcaption></figure>
   <p data-en="After 9 minutes and 38 seconds the foot was finished, including a short break and without any help. What took longest was pulling the rubber rim of the sole over the frame. We have made a note of that. Because our house rule is: if Anton gets stuck, the manual is wrong, not Anton.">Nach 9 Minuten und 38 Sekunden war der Fuß fertig, kurze Pause inklusive und ganz ohne Hilfe. Am längsten hat es gedauert, den Gummirand der Sohle über den Rahmen zu ziehen. Das haben wir uns notiert. Denn unsere Hausregel lautet: Wenn Anton hängen bleibt, ist die Anleitung falsch, nicht Anton.</p>
@@ -61,7 +58,7 @@
 
 <article class="eintrag" id="geschenk">
   <time datetime="2026-12-24">24.12.2026</time>
-  <h2><span class="chrom" data-en="“I am running!”">„Ich renne!“</span></h2>
+  <h2 data-en="“I am running!”">„Ich renne!“</h2>
   <p data-en="<b>Ad</b> · Toni is supported by PCBWay and Feetech."><b>Werbung</b> · Toni wird von PCBWay und Feetech unterstützt.</p>
   <p data-en="It was about 30 centimetres. But he covered them on his own.">Es waren etwa 30 Zentimeter. Aber die hat er allein geschafft.</p>
   <p data-en="On Christmas Eve, new servo motors from Feetech arrived. We put them under the tree, and Toni was told to find his present. After the start, nobody was steering: he searched with his own camera, recognised the parcel by the code on its gift tag, walked over, stopped and was delighted. Everything is computed on the robot itself. That this code means “motors” is written in his program, and his lines were prepared too.">An Heiligabend kamen neue Servomotoren von Feetech an. Wir haben sie unter den Baum gelegt, und Toni sollte sein Geschenk suchen. Nach dem Start hat niemand mehr gesteuert: Er suchte mit seiner eigenen Kamera, erkannte das Paket am Code auf dem Anhänger, lief hin, hielt an und freute sich. Alles rechnet auf dem Roboter selbst. Dass dieser Code „Motoren“ bedeutet, steht in seinem Programm, und auch seine Sätze waren vorbereitet.</p>
@@ -73,7 +70,7 @@
 
 <article class="eintrag" id="rucksack">
   <time datetime="2026-12-23">23.12.2026</time>
-  <h2><span class="chrom" data-en="“This is furniture.”">„Das ist ein Möbelstück.“</span></h2>
+  <h2 data-en="“This is furniture.”">„Das ist ein Möbelstück.“</h2>
   <p data-en="That is what Toni says about Alfred. Alfred is a labrador and is standing right next to him.">Das sagt Toni über Alfred. Alfred ist ein Labrador und steht direkt neben ihm.</p>
   <p data-en="Toni now has a treat backpack. It is called ΠΗΡΑ, is 3D-printed, and one motor drops seven treats, one after the other. On the table everything ran cleanly. In the living room, one real dog was enough to confuse him: the first treat had long since landed on the floor when Toni apologised because he thought his backpack was stuck. On the second try it worked. Treat delivered, treat eaten, robot still standing.">Toni hat jetzt einen Leckerli-Rucksack. Er heißt ΠΗΡΑ, kommt aus dem 3D-Drucker, und ein Motor wirft sieben Leckerlis nacheinander aus. Auf dem Tisch lief alles sauber. Im Wohnzimmer hat ein echter Hund gereicht, um ihn durcheinanderzubringen: Das erste Leckerli lag längst am Boden, da entschuldigte sich Toni, weil er dachte, der Rucksack klemmt. Beim zweiten Mal hat es geklappt. Leckerli geliefert, Leckerli gefressen, Roboter steht noch.</p>
   <figure class="clip hoch"><video src="assets/video/2312_alfred_leckerli.mp4" poster="assets/video/2312_alfred_leckerli.jpg" playsinline controls preload="none" width="720" height="900" aria-label="Toni steht mit Leckerli-Rucksack im Wohnzimmer neben dem Labrador Alfred" data-en-aria-label="Toni with his treat backpack in the living room next to Alfred the labrador"></video><figcaption><span data-en="The field test with Alfred, 90 seconds">Der Praxistest mit Alfred, 90 Sekunden</span><b data-en="Real footage · with sound">Echte Aufnahme · mit Ton</b></figcaption></figure>
@@ -84,7 +81,7 @@
 
 <article class="eintrag">
   <time datetime="2026-12-22">22.12.2026</time>
-  <h2><span class="chrom" data-en="Toni walks on his own">Toni läuft frei</span></h2>
+  <h2 data-en="Toni walks on his own">Toni läuft frei</h2>
   <p data-en="58 days after the first draft, Toni walks through the living room without a harness. His steps are still small, but they are his own: nobody programmed them, he learned them in simulation.">58 Tage nach dem ersten Entwurf läuft Toni ohne Halter durch das Wohnzimmer. Seine Schritte sind noch klein, aber sie gehören ihm: Niemand hat sie programmiert, er hat sie in der Simulation gelernt.</p>
   <figure class="clip"><video data-src="assets/video/2212_lauf.mp4?v=2" poster="assets/video/2212_lauf.jpg?v=2" muted loop playsinline controls preload="none" width="1280" height="720" aria-label="Toni läuft durch ein Wohnzimmer auf die Kamera zu, links ein Labrador, rechts eine Katze" data-en-aria-label="Toni walks through a living room towards the camera, a labrador on the left, a cat on the right"></video><figcaption><span data-en="Towards the camera, between dog and cat">Zwischen Hund und Katze auf die Kamera zu</span><b data-en="Real footage · floor retouched">Echte Aufnahme · Boden retuschiert</b></figcaption></figure>
   <p data-en="And he meets the family. Toni looks at people, dogs and cats and talks to them. Alfred takes a very close look back.">Und er trifft die Familie. Toni schaut Menschen, Hunde und Katzen an und spricht mit ihnen. Alfred schaut sehr genau zurück.</p>
@@ -93,7 +90,7 @@
 
 <article class="eintrag" id="cola">
   <time datetime="2026-12-22">22.12.2026</time>
-  <h2><span class="chrom" data-en="Find the cola">Finde die Cola</span></h2>
+  <h2 data-en="Find the cola">Finde die Cola</h2>
   <p data-en="Mission 001, in the middle of the night, on the kitchen floor: there is a bottle of cola somewhere here. Toni is supposed to find it. Nobody is holding a controller.">Mission 001, mitten in der Nacht, auf dem Küchenboden: Irgendwo steht eine Flasche Cola. Toni soll sie finden. Niemand hat einen Controller in der Hand.</p>
   <p data-en="Looking left: only the robot vacuum. Looking right: a red label. “Found it!” Then he turns towards the bottle, walks over, stops now and then, checks and corrects his course. It was the first task Toni solved on his own. He is not fast, and he says so himself: “I’m a robot, not a cheetah.”">Blick nach links: nur der Saugroboter. Blick nach rechts: ein rotes Etikett. „Found it!“ Dann dreht er sich zur Flasche, läuft los, bleibt zwischendurch stehen, schaut nach und korrigiert. Es war die erste Aufgabe, die Toni selbstständig gelöst hat. Schnell ist er dabei nicht, aber das sagt er selbst: „I’m a robot, not a cheetah.“</p>
   <figure class="clip hoch"><video src="assets/video/2212_cola.mp4" poster="assets/video/2212_cola.jpg" playsinline controls preload="none" width="720" height="900" aria-label="Toni sucht auf dem Küchenboden eine Colaflasche und läuft zu ihr hin" data-en-aria-label="Toni looks for a bottle of cola on the kitchen floor and walks over to it"></video><figcaption><span data-en="Mission 001, 48 seconds">Mission 001, 48 Sekunden</span><b data-en="Real footage · with sound">Echte Aufnahme · mit Ton</b></figcaption></figure>
@@ -102,7 +99,7 @@
 
 <article class="eintrag">
   <time datetime="2026-12-21">21.12.2026</time>
-  <h2><span class="chrom" data-en="Our own circuit boards">Unsere eigenen Platinen</span></h2>
+  <h2 data-en="Our own circuit boards">Unsere eigenen Platinen</h2>
   <p data-en="No more tangle of wires: head and body get their own boards, ΕΓΚΕΦΑΛΟΣ and ΣΩΜΑ. They carry the power supply for the Raspberry Pi, three servo buses, the motion sensor and the connectors for sound, light and distance sensors. The designs are finished; next we build and test the first samples.">Schluss mit dem Kabelgewirr: Kopf und Rumpf bekommen eigene Platinen, ΕΓΚΕΦΑΛΟΣ und ΣΩΜΑ. Auf ihnen sitzen die Stromversorgung für den Raspberry Pi, drei Servo-Busse, der Lagesensor und die Anschlüsse für Ton, Licht und Abstandssensoren. Die Entwürfe sind fertig, als Nächstes bauen und testen wir die ersten Muster.</p>
   <p data-en="More on the <a href='maker.html'>maker page</a>.">Mehr dazu auf der <a href="maker.html">Maker-Seite</a>.</p>
   <img src="assets/img/platinen/toni_set.jpg" alt="Kopfplatine und Rumpfplatine von Toni, schwarz mit weißem Druck" data-en-alt="Toni's head board and body board, black with white print" loading="lazy" width="1200" height="771">
@@ -110,52 +107,52 @@
 
 <article class="eintrag">
   <time datetime="2026-12-20">20.12.2026</time>
-  <h2><span class="chrom" data-en="Off by 8.7 degrees">8,7 Grad daneben</span></h2>
+  <h2 data-en="Off by 8.7 degrees">8,7 Grad daneben</h2>
   <p data-en="In simulation everything worked, in reality Toni tipped backwards. The cause was small: the hip zero point was off by 8.7 degrees. He had been standing on his heels all along, and we were looking for the mistake in the training.">In der Simulation lief alles, in echt kippte Toni nach hinten. Die Ursache war klein: Der Nullpunkt der Hüfte war um 8,7 Grad verstellt. Er stand die ganze Zeit auf den Fersen, und wir haben den Fehler im Training gesucht.</p>
   <figure class="clip hoch"><video data-src="assets/video/1912_hund_schlaeft.mp4" poster="assets/video/1912_hund_schlaeft.jpg" muted loop playsinline controls preload="none" width="720" height="900" aria-label="Toni geht durchs Zimmer, im Vordergrund schläft ein Labrador mit Halskragen" data-en-aria-label="Toni walks across the room while a labrador with a cone sleeps in the foreground"></video><figcaption><span data-en="19 Dec: walking practice, Alfred sleeps through it">19.12.: Lauftraining, Alfred verschläft es</span><b data-en="Real footage">Echte Aufnahme</b></figcaption></figure>
 </article>
 
 <article class="eintrag">
   <time datetime="2026-12-07">07.12.2026</time>
-  <h2><span class="chrom" data-en="He dances">Er tanzt</span></h2>
+  <h2 data-en="He dances">Er tanzt</h2>
   <p data-en="Toni listens to music through his microphones, looks for the beat and moves to it. It takes him a few seconds to find it. Then his whole body sways, without losing his feet.">Toni hört Musik über seine Mikrofone, sucht den Takt und bewegt sich dazu. Bis er ihn gefunden hat, dauert es ein paar Sekunden. Dann wippt er mit dem ganzen Körper, ohne die Füße zu verlieren.</p>
   <figure class="clip hoch"><video data-src="assets/video/0712_tanzen.mp4" poster="assets/video/0712_tanzen.jpg" muted loop playsinline controls preload="none" width="720" height="774" aria-label="Toni wippt auf einer Werkbank mit dem ganzen Körper" data-en-aria-label="Toni sways with his whole body on a workbench"></video><figcaption><span data-en="Toni sways to the beat">Toni wippt im Takt</span><b data-en="Real footage · no sound">Echte Aufnahme · ohne Ton</b></figcaption></figure>
 </article>
 
 <article class="eintrag">
   <time datetime="2026-12-06">06.12.2026</time>
-  <h2><span class="chrom" data-en="The same knee, five times">Fünfmal dasselbe Knie</span></h2>
+  <h2 data-en="The same knee, five times">Fünfmal dasselbe Knie</h2>
   <p data-en="The same knee servo has failed for the fifth time. Every footfall hits the gears with shocks they were not built for. The fix: a small coupling with soft pads now sits between servo and shin and absorbs the shock. It also goes into the simulation, so that Toni learns to walk with it.">Zum fünften Mal ist derselbe Knie-Servo kaputt. Beim Aufsetzen treffen Stöße das Getriebe, für die es nicht gebaut ist. Die Lösung: Zwischen Servo und Unterschenkel sitzt jetzt eine kleine Kupplung mit weichen Polstern, die den Stoß abfängt. Und sie wandert auch in die Simulation, damit Toni lernt, mit ihr zu laufen.</p>
 </article>
 
 <article class="eintrag">
   <time datetime="2026-11-21">21.11.2026</time>
-  <h2><span class="chrom" data-en="“Toni?”">„Toni?“</span></h2>
+  <h2 data-en="“Toni?”">„Toni?“</h2>
   <p data-en="He now has a name, and he answers to it. Say “Toni” and you get a reply, in his own voice and with his own opinion. The ring in his eye shows when he is listening.">Er hat jetzt einen Rufnamen, und er hört darauf. Wer „Toni“ sagt, bekommt eine Antwort, mit eigener Stimme und eigener Meinung. Der Augenring zeigt, ob er gerade zuhört.</p>
 </article>
 
 <article class="eintrag">
   <time datetime="2026-11-10">10.11.2026</time>
-  <h2><span class="chrom" data-en="First hero shots of the final design">Erste Hero-Shots des finalen Designs</span></h2>
+  <h2 data-en="First hero shots of the final design">Erste Hero-Shots des finalen Designs</h2>
   <p data-en="The complete robot assembly has been exported from CAD and rendered in Blender: studio, night and cut-out versions. The eye stays white when switched off; at night the eye ring and light band glow ice blue.">Die komplette Roboter-Baugruppe ist aus dem CAD exportiert und in Blender gerendert: Studio, Nacht und freigestellt. Das Auge bleibt im ausgeschalteten Zustand weiß, nachts leuchten Augenring und Lichtband eisblau.</p>
   <img src="assets/img/held_profil_hell_1600.jpg" alt="4NT-ØN im Profil, Studiolicht" data-en-alt="4NT-ØN in profile, studio light" loading="lazy" width="1600" height="900">
 </article>
 
 <article class="eintrag">
   <time datetime="2026-11-06">06.11.2026</time>
-  <h2><span class="chrom" data-en="Weighed, not estimated">Gewogen statt geschätzt</span></h2>
-  <p data-en="The first printed parts have been weighed. The real weights go straight into the training, so that the simulation matches the robot. In parallel, the manual is being written in the style of the model kits of the 90s.">Die ersten gedruckten Teile sind gewogen. Die echten Massen fließen direkt ins Training, damit die Simulation zum Roboter passt. Parallel entsteht die Bauanleitung im Stil der Modellbausätze der 90er.</p>
+  <h2 data-en="Weighed, not estimated">Gewogen statt geschätzt</h2>
+  <p data-en="The first printed parts have been weighed. The real weights go straight into the training, so that the simulation matches the robot. The manual is being written at the same time.">Die ersten gedruckten Teile sind gewogen. Die echten Massen fließen direkt ins Training, damit die Simulation zum Roboter passt. Parallel entsteht die Bauanleitung.</p>
 </article>
 
 <article class="eintrag">
   <time datetime="2026-11-05">05.11.2026</time>
-  <h2><span class="chrom" data-en="Training with Alfred and Marley">Training mit Alfred und Marley</span></h2>
+  <h2 data-en="Training with Alfred and Marley">Training mit Alfred und Marley</h2>
   <p data-en="Two new training partners in the simulation: Alfred, a 39&nbsp;kg labrador, and Marley, a 3.5&nbsp;kg cat. 4NT-ØN learns to walk while animals bump into him, sniff at him and wind around his legs.">Zwei neue Trainingspartner in der Simulation: Alfred, Labrador, 39&nbsp;kg, und Marley, Kater, 3,5&nbsp;kg. 4NT-ØN lernt zu laufen, während Tiere ihn anstupsen, beschnüffeln und um seine Beine streichen.</p>
 </article>
 
 <article class="eintrag">
   <time datetime="2026-10-29">29.10.2026</time>
-  <h2><span class="chrom" data-en="Standing up from any position">Aufstehen aus jeder Lage</span></h2>
+  <h2 data-en="Standing up from any position">Aufstehen aus jeder Lage</h2>
   <p data-en="After about 4,000 training iterations came the breakthrough: in simulation 4NT-ØN now stands up from his back, his belly and from sitting – in 128 out of 128 trials each, from his back in under two seconds. No arms, just legs and balance.">Nach rund 4.000 Trainingsdurchläufen kam der Durchbruch: In der Simulation steht 4NT-ØN jetzt aus Rückenlage, Bauchlage und aus dem Sitz auf – jeweils in 128 von 128 Versuchen, aus der Rückenlage in unter zwei Sekunden. Ohne Arme, nur mit Beinen und Balance.</p>
   <figure class="clip"><video data-src="assets/video/2910_sim_aufstehen.mp4" poster="assets/video/2910_sim_aufstehen.jpg" muted loop playsinline controls preload="none" width="960" height="720" aria-label="Simulation: Der Roboter zappelt am Boden, rollt sich, macht Kopfstand und steht schließlich auf" data-en-aria-label="Simulation: the robot flails on the ground, rolls over, does a headstand and finally stands up"></video><figcaption><span data-en="From the first failed attempts to the breakthrough">Von den ersten Fehlversuchen bis zum Durchbruch</span><b data-en="Simulation">Simulation</b></figcaption></figure>
 </article>
@@ -164,6 +161,6 @@
 </main>
 <footer id="fuss"></footer>
 <script src="js/config.js"></script>
-<script src="js/seite.js?v=20261227e"></script>
+<script src="js/seite.js?v=20261227f"></script>
 </body>
 </html>
