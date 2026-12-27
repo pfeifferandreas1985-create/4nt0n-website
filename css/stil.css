@@ -596,3 +596,4 @@ p { margin: 0 0 1rem; }
 .papier a.knopf { color: var(--tinte); }
 @media (max-width: 480px) { .kachel { padding: 1rem .8rem; min-width: 0; } .kachel .zahl { font-size: 1.6rem; } }
 @media (max-width: 380px) { h2 { font-size: 1.32rem; } }
+.buehne-gross > img { -webkit-mask: none; mask: none; -webkit-mask-image: none; mask-image: none; mix-blend-mode: normal; }
