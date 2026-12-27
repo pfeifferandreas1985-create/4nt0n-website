@@ -156,6 +156,17 @@
     });
   }
 
+  /* ---------- Anhalten-Knopf für stumme Schleifen ---------- */
+  document.querySelectorAll(".halt").forEach(function (k) {
+    var v = k.parentNode.querySelector("video");
+    k.classList.add("aus");
+    v.addEventListener("play", function () { k.classList.remove("aus"); });
+    v.addEventListener("pause", function () { k.classList.add("aus"); });
+    k.addEventListener("click", function () {
+      if (v.paused) { delete v.dataset.halt; if (!v.src) v.src = v.dataset.src; v.play(); } else { v.dataset.halt = "1"; v.pause(); }
+    });
+  });
+
   /* ---------- Videos erst laden und abspielen, wenn sie sichtbar sind ---------- */
   var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var vids = document.querySelectorAll("video[data-src]");
@@ -165,7 +176,7 @@
         var v = en.target;
         if (en.isIntersecting) {
           if (!v.src) { v.src = v.dataset.src; }
-          if (!still) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+          if (!still && !v.dataset.halt) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
         } else if (!v.paused) { v.pause(); }
       });
     }, { rootMargin: "200px 0px", threshold: 0.25 });
