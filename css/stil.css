@@ -590,3 +590,9 @@ p { margin: 0 0 1rem; }
 .rundum figure:nth-child(n+4) { order: 2; }
 .rundum figcaption { margin-top: .5rem; font-family: var(--mono); font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; color: var(--gedimmt); }
 @media (max-width: 760px) { .rundum::before { display: none; } .rundum figure { order: 0 !important; flex-basis: calc(var(--v) * 160px); } }
+#bausatz .schritte { margin-top: clamp(36px, 5vw, 60px); }
+.stars .gross { grid-column: 1 / -1; } .stars .gross .clip video { aspect-ratio: 16 / 9; object-position: 50% 50%; }
+#bausatz .preis-eigenschaft dd { font-size: clamp(2.6rem, 5vw, 3.6rem); line-height: 1.05; }
+.papier a.knopf { color: var(--tinte); }
+@media (max-width: 480px) { .kachel { padding: 1rem .8rem; min-width: 0; } .kachel .zahl { font-size: 1.6rem; } }
+@media (max-width: 380px) { h2 { font-size: 1.32rem; } }
