@@ -13,7 +13,7 @@
 <meta name="theme-color" content="#edf0f2">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/stil.css?v=20261228a">
+<link rel="stylesheet" href="css/stil.css?v=20261228b">
 </head>
 <body data-seite="start">
 <a class="sr" href="#inhalt">Zum Inhalt</a>
@@ -43,8 +43,10 @@
 </div></section>
 
 <section class="teil lernen" id="lernen" aria-labelledby="lernen-titel">
-  <div class="innen kopfzeile"><h2 id="lernen-titel" data-en="He learns to walk like we do: by practising.">Laufen lernt er wie wir: durch Üben.</h2><p class="vorspann" data-en="In simulation, 4,096 Tonis practise at the same time. They stumble, start over and grow steadier. What works moves into the real Toni.">In der Simulation üben 4.096 Tonis gleichzeitig. Sie stolpern, fangen neu an und werden immer sicherer. Was klappt, übernimmt der echte Toni.</p></div>
-  <div class="breitbild"><img src="assets/img/start/halle.jpg" width="1920" height="1080" loading="lazy" alt="Trainingshalle in der Simulation: viele Tonis üben auf nummerierten Feldern mit Teppich, Kabeln, Rampe und Kisten" data-en-alt="Training hall in simulation: many Tonis practise on numbered fields with a rug, cables, a ramp and boxes"><p class="schild" data-en="Toni’s training hall · simulation">Tonis Trainingshalle · Simulation</p></div>
+  <!-- Film tauschen: Datei 2812_trainingshalle.mp4 (und .jpg) ersetzen, dann ?v= hochzählen -->
+  <div class="breitbild film"><video data-src="assets/video/2812_trainingshalle.mp4?v=1" poster="assets/video/2812_trainingshalle.jpg?v=1" muted playsinline preload="none" width="1920" height="1080" aria-label="Simulation: Kamerafahrt von Tonis Auge durch seine Trainingshalle bis zum Blick von oben auf alle Felder" data-en-aria-label="Simulation: the camera moves from Toni’s eye through his training hall and ends high above all the fields"></video><button class="halt" type="button" aria-label="Video anhalten oder abspielen" data-en-aria-label="Pause or play video"></button><p class="schild" data-en="Toni’s training hall · simulation">Tonis Trainingshalle · Simulation</p></div>
+  <p class="innen film-zeile" data-en="Computed simulation: 18 runs, copied onto 1,024 fields.">Gerechnete Simulation: 18 Läufe, auf 1.024 Felder kopiert.</p>
+  <div class="innen kopfzeile"><h2 id="lernen-titel" data-en="He learns to walk like we do: by practising.">Laufen lernt er wie wir: durch Üben.</h2><p class="vorspann" data-en="In simulation, 4,096 Tonis practise on level ground at the same time. They stumble, start over and grow steadier. What works moves into the real Toni.">In der Simulation üben 4.096 Tonis gleichzeitig auf ebenem Boden. Sie stolpern, fangen neu an und werden immer sicherer. Was klappt, übernimmt der echte Toni.</p></div>
   <div class="plan"><div class="innen">
     <div class="plan-kopf"><h3 data-en="A hall full of everyday life.">Eine Halle voller Alltag.</h3><p data-en="Rug edges, cables, narrow gaps, visitors: on ten simulated fields we test how safely Toni gets through a home.">Teppichkanten, Kabel, enge Gassen, Besuch: Auf zehn simulierten Feldern prüfen wir, wie sicher Toni durch eine Wohnung kommt.</p></div>
     <ol class="felder"><li class="feld"><b>1</b><h4 data-en="Rug edge">Teppichkante</h4><p data-en="Lift the foot, keep going">Fuß heben, weitergehen</p></li>
