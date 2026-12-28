@@ -99,15 +99,16 @@ h3 { font-weight: 500; font-size: 1.2rem; line-height: 1.3; }
 @media (max-width: 420px) { .felder { gap: 10px; } .feld { padding: 10px 12px 14px; } }
 .kabel { position: absolute; left: 0; bottom: 100%; margin-bottom: -26px; width: 100%; height: clamp(46px, 9vw, 130px); pointer-events: none; fill: none; overflow: visible; }
 /* Droide */
-.droide { position: relative; background: #d3d7dc; overflow: hidden; }
-.droide > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+/* Toni steht links, der Text rechts: Das Bild folgt der Höhe des Abschnitts, nicht der Fensterbreite. Farbverlauf = Bildhintergrund, Ränder laufen aus. */
+.droide { position: relative; background: linear-gradient(#d7dadf 32%, #d0d3da 40%, #cbd0d6 50%, #c9ced4 60%, #c7ccd2 70%, #c3c8ce 82%, #c4c9cf); overflow: hidden; }
+.droide > img { position: absolute; top: 0; left: calc(50% - min(24vw, 310px)); height: 100%; width: auto; max-width: none; aspect-ratio: 2880 / 1792; transform: translateX(-51.3%); -webkit-mask-image: linear-gradient(90deg, transparent, #000 24%, #000 70%, transparent 96%); mask-image: linear-gradient(90deg, transparent, #000 24%, #000 70%, transparent 96%); }
 .droide .innen { position: relative; min-height: min(62vw, 900px); display: flex; flex-direction: column; justify-content: center; padding-top: 72px; padding-bottom: 72px; }
-.droide .text { width: 28.5%; margin-left: auto; }
+.droide .text { width: 46%; margin-left: auto; }
 .eigen { margin-top: 2.2rem; border-top: 1px solid var(--linie); }
 .eigen li { display: grid; padding: .8rem 0; border-bottom: 1px solid var(--linie); line-height: 1.45; }
 .eigen b { font-weight: 500; }
 @media (max-width: 900px) {
-  .droide > img { position: static; height: auto; aspect-ratio: 1; object-position: 64% 50%; }
+  .droide { background: #d3d7dc; } .droide > img { position: static; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: 52% 50%; transform: none; -webkit-mask-image: none; mask-image: none; }
   .droide .innen { min-height: 0; padding-top: 40px; } .droide .text { width: auto; margin: 0; }
 }
 /* Daten */
