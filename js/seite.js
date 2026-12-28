@@ -34,7 +34,7 @@
       '<div class="innen">' +
       '<a class="gtr" href="index.html" aria-label="Good Time Robotics – Startseite">Good Time <span>Robotics</span></a>' +
       '<button class="menue" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menü" data-en-aria-label="Menu">' +
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 6h18M3 12h18M3 18h18"/></svg><span class="wort" data-en="Menu">Menü</span></button>' +
       '<nav class="nav" id="nav" aria-label="Hauptmenü">' + links +
       '<button class="sprache" type="button" aria-label="Sprache wechseln / switch language"><b class="de">DE</b> / <span class="en">EN</span></button></nav>' +
       '<a class="knopf" href="index.html#reservieren"><span data-en="Reserve">Reservieren</span></a>' +
