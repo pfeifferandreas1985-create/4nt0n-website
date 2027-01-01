@@ -96,7 +96,7 @@ h3 { font-weight: 500; font-size: 1.2rem; line-height: 1.3; }
 /* Lernen: großes Bild, darunter die Halle von oben */
 .lernen { background: var(--boden); padding-top: 0; padding-bottom: 0; }
 .breitbild { position: relative; }
-.lernen > .film-zeile { margin-top: 14px; margin-bottom: clamp(40px, 5vw, 72px); font-size: .9rem; color: var(--leise); } @media (max-width: 560px) { .film .schild { bottom: 8px; } } .lernen > .film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--boden2); }
+.technik { padding-top: 0; } .lernen > .film-zeile, .technik > .film-zeile { margin-top: 14px; margin-bottom: clamp(40px, 5vw, 72px); font-size: .9rem; color: var(--leise); } @media (max-width: 560px) { .film .schild { bottom: 8px; } } .lernen > .film video, .technik > .film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--boden2); }
 .breitbild img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; filter: brightness(1.05); }
 @media (max-width: 760px) { .breitbild img { aspect-ratio: 1; object-position: 47% 50%; } }
 .plan { background-color: var(--boden); background-image: linear-gradient(var(--fuge) 2px, transparent 2px), linear-gradient(90deg, var(--fuge) 2px, transparent 2px), conic-gradient(var(--boden2) 25%, transparent 0 50%, var(--boden2) 0 75%, transparent 0); background-size: 128px 128px; background-position: center top; padding: clamp(56px, 7vw, 110px) 0 clamp(72px, 9vw, 130px); }
@@ -275,5 +275,3 @@ details > summary { cursor: pointer; list-style: none; position: relative; paddi
 /* Devlog */
 .eintrag { padding-bottom: clamp(48px, 6vw, 80px); margin-bottom: clamp(48px, 6vw, 80px); border-bottom: 1px solid var(--linie); } .eintrag:last-child { border: 0; margin: 0; padding: 0; } .eintrag time { color: var(--leise); } .eintrag h2 { margin-top: .3rem; } .eintrag .clip { margin-top: 1.6rem; } .eintrag > img { margin-top: 1.6rem; border-radius: 4px; }
 /* Abstand zum Kopf regelt scroll-padding-top an html */
-.technikfilm { margin: clamp(20px, 3vw, 40px) 0 clamp(28px, 4vw, 52px); } .technikfilm video { display: block; height: auto; aspect-ratio: 16 / 9; background: #151310; }
-@media (max-width: 760px) { .technikfilm { margin-left: calc(-1 * var(--rand)); margin-right: calc(-1 * var(--rand)); } .technikfilm video { border-radius: 0; } .technikfilm figcaption { padding: 0 var(--rand); } }
