@@ -167,6 +167,42 @@
     });
   });
 
+  /* ---------- Ein Knopf für alle Animationen einer Übersicht ---------- */
+  document.querySelectorAll("[data-halt-alle]").forEach(function (k) {
+    var v = k.closest("section").querySelectorAll("video[data-src]"), aus = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function text() { var en = document.documentElement.lang === "en", d = k.dataset, w = aus ? "an" : "aus"; k.textContent = en ? d[w + "En"] : d[w]; k.dataset.en = d[w + "En"]; }
+    k.addEventListener("click", function () {
+      aus = !aus;
+      v.forEach(function (x) { if (aus) { x.dataset.halt = "1"; x.pause(); } else { delete x.dataset.halt; if (!x.src) x.src = x.dataset.src; var p = x.play(); if (p && p.catch) p.catch(function () {}); } });
+      text();
+    });
+    if (aus) { k.textContent = k.dataset.an; k.dataset.en = k.dataset.anEn; }
+    new MutationObserver(text).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+    if (document.documentElement.lang === "en") text();
+  });
+
+  /* ---------- Videos über der Seite öffnen (a[data-film]); ohne <dialog> öffnet der Link die Datei ---------- */
+  var filme = document.querySelectorAll("a[data-film]");
+  if (filme.length && window.HTMLDialogElement) {
+    var dlg = document.createElement("dialog"); dlg.className = "film";
+    dlg.innerHTML = '<div><b></b><button type="button"></button></div><video controls playsinline></video>';
+    document.body.appendChild(dlg);
+    var fv = dlg.querySelector("video"), fk = dlg.querySelector("button");
+    fk.addEventListener("click", function () { dlg.close(); });
+    dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener("close", function () { fv.pause(); fv.removeAttribute("src"); fv.load(); });
+    filme.forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+        e.preventDefault();
+        var en = document.documentElement.lang === "en", titel = en ? a.dataset.titelEn : a.dataset.titel;
+        dlg.querySelector("b").textContent = titel; fk.textContent = en ? "Close" : "Schließen"; dlg.setAttribute("aria-label", titel);
+        fv.style.setProperty("--sv", a.dataset.b / a.dataset.h); fv.src = a.getAttribute("href");
+        dlg.showModal(); var p = fv.play(); if (p && p.catch) p.catch(function () {});
+      });
+    });
+  }
+
   /* ---------- Videos erst laden und abspielen, wenn sie sichtbar sind ---------- */
   var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var vids = document.querySelectorAll("video[data-src]");
