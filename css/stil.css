@@ -96,7 +96,7 @@ h3 { font-weight: 500; font-size: 1.2rem; line-height: 1.3; }
 /* Lernen: großes Bild, darunter die Halle von oben */
 .lernen { background: var(--boden); padding-top: 0; padding-bottom: 0; }
 .breitbild { position: relative; }
-.technik { padding-top: 0; } .lernen > .film-zeile, .technik > .film-zeile { margin-top: 14px; margin-bottom: clamp(40px, 5vw, 72px); font-size: .9rem; color: var(--leise); } @media (max-width: 560px) { .film .schild { bottom: 8px; } } .lernen > .film video, .technik > .film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--boden2); }
+.technik, .bausatz { padding-top: 0; } .lernen > .film-zeile, .technik > .film-zeile, .bausatz > .film-zeile { margin-top: 14px; margin-bottom: clamp(40px, 5vw, 72px); font-size: .9rem; color: var(--leise); } @media (max-width: 560px) { .film .schild { bottom: 8px; } } .lernen > .film video, .technik > .film video, .bausatz > .film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--boden2); }
 .breitbild img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; filter: brightness(1.05); }
 @media (max-width: 760px) { .breitbild img { aspect-ratio: 1; object-position: 47% 50%; } }
 .plan { background-color: var(--boden); background-image: linear-gradient(var(--fuge) 2px, transparent 2px), linear-gradient(90deg, var(--fuge) 2px, transparent 2px), conic-gradient(var(--boden2) 25%, transparent 0 50%, var(--boden2) 0 75%, transparent 0); background-size: 128px 128px; background-position: center top; padding: clamp(56px, 7vw, 110px) 0 clamp(72px, 9vw, 130px); }
@@ -142,7 +142,7 @@ h3 { font-weight: 500; font-size: 1.2rem; line-height: 1.3; }
 .schritte { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 3vw, 48px); margin-top: clamp(44px, 6vw, 84px); }
 .schritte li { border-top: 2px solid var(--ziffer); padding-top: 1rem; }
 .schritte p { margin-top: .3rem; color: #3a474d; }
-.bausatz .klein { color: #3a474d; }
+.bausatz .klein, .bausatz > .film-zeile { color: #3a474d; }
 @media (max-width: 860px) { .kiste, .schritte { grid-template-columns: 1fr; } }
 /* Reservieren */
 .platz { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(32px, 6vw, 100px); align-items: start; }
